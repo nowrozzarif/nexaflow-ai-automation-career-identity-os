@@ -1,0 +1,10 @@
+﻿name: NexaFlow Repo Hygiene & Secret Scan
+on: [push, pull_request]
+jobs:
+  hygiene-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify no .env file committed
+        run: |
+          if [ -f ".env" ]; then echo "ERROR: .env committed!"; exit 1; fi

@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+  <rect width="1584" height="396" fill="#0F172A"/>
+  <circle cx="1420" cy="198" r="240" fill="#0EA5E9" fill-opacity="0.08"/>
+  <circle cx="1420" cy="198" r="140" fill="#10B981" fill-opacity="0.10"/>
+  <text x="110" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC">NexaFlow Automation Studio</text>
+  <text x="110" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#38BDF8">AI Workflow Automation • RAG Systems • Voice AI • Python &amp; CRM Pipelines</text>
+  <text x="110" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#94A3B8">Intelligent Automation. Measurable Business Impact. | B2B Services &amp; Digital Agencies</text>
+  <rect x="110" y="302" width="340" height="44" rx="8" fill="#10B981"/>
+  <text x="280" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">Python • FastAPI • n8n • Make • Qdrant</text>
+</svg>

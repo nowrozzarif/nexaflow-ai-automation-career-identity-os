@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180">
+  <rect width="760" height="180" rx="20" fill="#0F172A"/>
+  <circle cx="72" cy="90" r="14" fill="#0EA5E9"/>
+  <circle cx="136" cy="56" r="12" fill="#10B981"/>
+  <circle cx="136" cy="124" r="12" fill="#0EA5E9"/>
+  <path d="M84 84 L124 62 M84 96 L124 118" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <text x="175" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#F8FAFC" letter-spacing="2">NexaFlow</text>
+  <text x="177" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#94A3B8" letter-spacing="3">AUTOMATION STUDIO</text>
+</svg>
